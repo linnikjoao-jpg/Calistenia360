@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Calistenia 360",
+    "slug": "calistenia-360",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#090D12"
+    },
+    "android": {
+      "package": "com.calistenia360.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#090D12"
+      }
+    }
+  }
+}
